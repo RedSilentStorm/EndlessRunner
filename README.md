@@ -2,13 +2,7 @@
 
 My first Unity game: a simple 3-lane endless runner I built to learn the fundamentals of game development. The character runs forward automatically, and you avoid obstacles by switching lanes, jumping or crouching. The farther you go, the higher your score.
 
-![Gameplay](https://github.com/user-attachments/assets/77257b76-0303-4318-b762-3f45ddffa25b)
-
 ## Screenshots
-
-| Start | Running |
-|---|---|
-| ![Start](https://github.com/user-attachments/assets/7f5b3188-3ec2-4a4c-ab3d-260de6ee79e7) | ![Running](https://github.com/user-attachments/assets/77257b76-0303-4318-b762-3f45ddffa25b) |
 
 | Jumping over an obstacle | Crouching under an obstacle |
 |---|---|
