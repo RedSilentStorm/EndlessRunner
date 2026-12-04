@@ -1,5 +1,4 @@
 using System.Collections;
-using System.Collections.Specialized;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -92,7 +91,7 @@ public class PlayerController : MonoBehaviour
         if (collision.gameObject.CompareTag("Obstacle"))
         {
             Debug.Log("Game Over");
-            FindObjectOfType<UIManager>().ShowGameOver();
+            FindFirstObjectByType<UIManager>().ShowGameOver();
         }
     }
 
@@ -100,7 +99,7 @@ public class PlayerController : MonoBehaviour
     {
         if (other.gameObject.CompareTag("RoadTrigger"))
         {
-            FindObjectOfType<RoadSpawner>().SpawnRoad();
+            FindFirstObjectByType<RoadSpawner>().SpawnRoad();
 
             Destroy(other.transform.parent.gameObject, 1.5f);
         }

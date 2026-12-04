@@ -5,14 +5,18 @@ public class ScoreManager : MonoBehaviour
 {
     public TextMeshProUGUI scoreText;
     private float score;
+    private PlayerController player;
+
+    void Start()
+    {
+        player = FindFirstObjectByType<PlayerController>();
+    }
 
     void Update()
     {
-        PlayerController player = FindObjectOfType<PlayerController>();
         if (player != null)
         {
-            float speed = player.currentSpeed;
-            score += speed * Time.deltaTime;
+            score += player.currentSpeed * Time.deltaTime;
             scoreText.text = "Score: " + Mathf.FloorToInt(score).ToString();
         }
     }
